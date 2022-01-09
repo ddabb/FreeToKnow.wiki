@@ -1,0 +1,1 @@
+打开小程序的project.config.json文件，找到"appid"节点，写入自己的小程序的appid
